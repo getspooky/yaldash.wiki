@@ -265,10 +265,11 @@ php artisan migrate
 
 # Defining Relationships
 
-Database tables are often related to one another. For example, a blog post may have many comments, or an order could be related to the user who placed it. Eloquent makes managing and working with these relationships easy. so go to App\User.php and add UserRelation
+Database tables are often related to one another. For example, a blog post may have many comments, or an order could be related to the user who placed it. Eloquent makes managing and working with these relationships easy. so go to App\User.php and add UserRelation:
 
 <pre>
-   <?php
+
+<?php
 
 namespace App;
 
@@ -281,10 +282,13 @@ class User extends Authenticatable
     use Notifiable,UserRelation;
 
 }
+
+?>
     
 </pre>
 
 # Defining Resources
+
 By default, Laravel dashboard resources are stored in the resources directory of your application. You may generate a new resource using the dashboard:resource Artisan command:
 
 php artisan LaravelDash:resource {name}
