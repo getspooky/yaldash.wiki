@@ -287,4 +287,7 @@ class User extends Authenticatable
 
 By default, Laravel dashboard resources are stored in the resources directory of your application. You may generate a new resource using the dashboard:resource Artisan command:
 
+<pre>
 php artisan LaravelDash:resource {name}
+</pre>
+
