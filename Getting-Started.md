@@ -269,8 +269,6 @@ Database tables are often related to one another. For example, a blog post may h
 
 <pre>
 
-<?php
-
 namespace App;
 
 use Illuminate\Notifications\Notifiable;
@@ -282,8 +280,6 @@ class User extends Authenticatable
     use Notifiable,UserRelation;
 
 }
-
-?>
     
 </pre>
 
