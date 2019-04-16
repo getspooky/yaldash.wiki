@@ -102,7 +102,7 @@ Laravel dashboard will automatically register its service provider if you are us
 Next, you need to publish the laravel dashboard configuration file:
 
 <pre>
- php artisan vendor:publish --provider="\Yasser\LaravelDashboard\DashboardServiceProvider" --tag="config"
+ php artisan vendor:publish --provider="Yasser\LaravelDashboard\DashboardServiceProvider" --tag="config"
 </pre>
 
 This is the default content of the config file that will be published as config/laravelDash.php:
