@@ -24,6 +24,11 @@ Laravel dashboard is super easy to install. After creating your new Laravel appl
 composer require yal/laraveldash
 </pre>
 
+# Authentication
+Laravel provides a quick way to scaffold all of the routes and views you need for authentication using one simple command:
+
+<pre>php artisan make:auth</pre>
+
 # Configuration
 Firstly, make sure to create a new database and add your database credentials to your .env file :
 
